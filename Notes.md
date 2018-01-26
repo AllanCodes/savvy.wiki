@@ -3,18 +3,18 @@ Currently pulls categories (and count) and events in a radius(mi/km) of a city.
     * Stores in a firebase database:
 
 
-```{```
-    ```"name_of_event": {```
+`{`
+    `"name_of_event"`: `{`
 
-                        ```"name": ```
-                          ```...```
-    ```},```
-    ```"name_of_event": {```
+                        `"name":`
+                          `...`
+    `},`
+    `"name_of_event": {`
 
-                        ```"name": ```
-                          ```...```
-    ```},```
-```}```
+                        `"name": `
+                          `...`
+    `},`
+`}`
 
 Users:
 
